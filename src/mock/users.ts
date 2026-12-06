@@ -1,0 +1,117 @@
+import type { Team, User } from "@/types";
+
+export const users: User[] = [
+  {
+    id: "u1",
+    name: "Maya Herrera",
+    email: "maya.herrera@tcticketing.io",
+    initials: "MH",
+    color: "#6366f1",
+    title: "Product Manager",
+    teamIds: ["team_product"],
+  },
+  {
+    id: "u2",
+    name: "Devin Osei",
+    email: "devin.osei@tcticketing.io",
+    initials: "DO",
+    color: "#0ea5e9",
+    title: "Staff Engineer",
+    teamIds: ["team_engineering"],
+  },
+  {
+    id: "u3",
+    name: "Priya Raman",
+    email: "priya.raman@tcticketing.io",
+    initials: "PR",
+    color: "#10b981",
+    title: "Design Lead",
+    teamIds: ["team_design"],
+  },
+  {
+    id: "u4",
+    name: "Luca Bianchi",
+    email: "luca.bianchi@tcticketing.io",
+    initials: "LB",
+    color: "#f59e0b",
+    title: "Frontend Engineer",
+    teamIds: ["team_engineering"],
+  },
+  {
+    id: "u5",
+    name: "Amara Nwosu",
+    email: "amara.nwosu@tcticketing.io",
+    initials: "AN",
+    color: "#ec4899",
+    title: "Backend Engineer",
+    teamIds: ["team_engineering"],
+  },
+  {
+    id: "u6",
+    name: "Ren Takahashi",
+    email: "ren.takahashi@tcticketing.io",
+    initials: "RT",
+    color: "#8b5cf6",
+    title: "Product Designer",
+    teamIds: ["team_design"],
+  },
+  {
+    id: "u7",
+    name: "Sofia Marchetti",
+    email: "sofia.marchetti@tcticketing.io",
+    initials: "SM",
+    color: "#14b8a6",
+    title: "QA Engineer",
+    teamIds: ["team_engineering"],
+  },
+  {
+    id: "u8",
+    name: "Noah Feldman",
+    email: "noah.feldman@tcticketing.io",
+    initials: "NF",
+    color: "#ef4444",
+    title: "Engineering Manager",
+    teamIds: ["team_engineering", "team_product"],
+  },
+  {
+    id: "u9",
+    name: "Ines Duarte",
+    email: "ines.duarte@tcticketing.io",
+    initials: "ID",
+    color: "#f97316",
+    title: "UX Researcher",
+    teamIds: ["team_design", "team_product"],
+  },
+  {
+    id: "u10",
+    name: "Kofi Mensah",
+    email: "kofi.mensah@tcticketing.io",
+    initials: "KM",
+    color: "#64748b",
+    title: "Data Analyst",
+    teamIds: ["team_product"],
+  },
+];
+
+export const CURRENT_USER_ID = "u1";
+
+export const teams: Team[] = [
+  {
+    id: "team_product",
+    name: "Product",
+    description: "Roadmap, discovery and go-to-market for the TC Ticketing Tool suite.",
+    memberIds: ["u1", "u8", "u9", "u10"],
+  },
+  {
+    id: "team_engineering",
+    name: "Engineering",
+    description: "Platform, API and web application delivery.",
+    memberIds: ["u2", "u4", "u5", "u7", "u8"],
+  },
+  {
+    id: "team_design",
+    name: "Design",
+    description: "Product design, design system and user research.",
+    memberIds: ["u3", "u6", "u9"],
+  },
+];
